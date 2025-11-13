@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+env/
+venv/
+
+# 大文件 / 模型 / 数据
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.npz
+*.npy
+
+# 日志
+logs/
+*.log
+
+# VSCode 配置
+.vscode/
